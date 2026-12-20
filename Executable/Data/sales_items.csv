@@ -1,0 +1,5 @@
+invoiceId,productId,productName,unit,quantity,unitPrice,lineTotal
+INV-5001,PRD-1001,WPC Fluted Wall Panel - Walnut,Panel,20,1950.00,39000.00
+INV-5001,PRD-1006,Standard Gypsum Board (Moisture Resistant),Sheet,30,1750.00,52500.00
+INV-5002,PRD-1013,PU Faux Stone Panel - Slate Charcoal,Panel,12,3850.00,46200.00
+INV-5002,PRD-1018,High-Gloss UV Marble Sheet - Nero Gold,Sheet,10,4500.00,45000.00

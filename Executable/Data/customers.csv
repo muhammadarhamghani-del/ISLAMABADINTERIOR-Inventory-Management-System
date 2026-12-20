@@ -1,0 +1,5 @@
+id,name,phone,email,address,customerType
+CUS-101,Al-Noor Builders & Developers,+92-300-8501122,procurement@alnoorbuilders.pk,"DHA Phase 2, Islamabad",Contractor
+CUS-102,Studio Aaraish Interiors,+92-321-5190088,design@studioaaraish.pk,"F-7 Markaz, Islamabad",Interior Designer
+CUS-103,Engr. Hamza Farooq,+92-334-5523344,hamza.farooq@gmail.com,"Bahria Town Phase 7, Rawalpindi",Retail
+CUS-104,Capital Commercial Plazas,+92-312-9004411,admin@capitalplazas.pk,"Blue Area, Islamabad",Wholesale

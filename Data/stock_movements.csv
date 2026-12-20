@@ -1,0 +1,4 @@
+movementId,productId,productName,warehouseId,type,quantityChange,previousQty,newQty,timestamp,referenceId,reason
+MOV-7001,PRD-1001,WPC Fluted Wall Panel - Walnut,WH-101,Purchase,60,45,105,2026-12-10 11:20:00,PO-1998,Initial showroom batch
+MOV-7002,PRD-1001,WPC Fluted Wall Panel - Walnut,WH-101,Sale,-20,105,85,2026-12-14 15:40:00,INV-5001,Sold to Al-Noor Builders & Developers
+MOV-7003,PRD-1013,PU Faux Stone Panel - Slate Charcoal,WH-101,Sale,-12,40,28,2026-12-17 13:15:00,INV-5002,Sold to Studio Aaraish Interiors

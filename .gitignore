@@ -1,0 +1,15 @@
+# Build outputs
+build/
+build_release/
+cmake-build-*/
+CMakeLists.txt.user*
+test_data_tmp/
+
+# IDE & OS files
+.vscode/
+.vs/
+.DS_Store
+Thumbs.db
+*.obj
+*.o
+*.pdb

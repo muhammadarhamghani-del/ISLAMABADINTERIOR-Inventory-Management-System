@@ -1,0 +1,3 @@
+invoiceId,customerId,customerName,invoiceDate,subtotal,discountPercent,taxPercent,grandTotal,paymentMethod,notes
+INV-5001,CUS-101,Al-Noor Builders & Developers,2026-12-14,91500.00,5.00,0.00,86925.00,Bank Transfer,Delivered to DHA Phase 2 site
+INV-5002,CUS-102,Studio Aaraish Interiors,2026-12-17,91200.00,2.00,0.00,89376.00,Cash,Feature wall package - F-7 residence

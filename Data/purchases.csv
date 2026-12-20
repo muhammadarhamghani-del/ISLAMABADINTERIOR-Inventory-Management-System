@@ -1,0 +1,6 @@
+orderId,supplierId,supplierName,productId,productName,warehouseId,quantity,unitCost,totalCost,orderDate,status,notes
+PO-2001,SUP-103,Margalla Gypsum & Boards,PRD-1009,Fiber Cement Board - Exterior Grade,WH-102,40,2450.00,98000.00,2026-12-18,Pending,Urgent restock for DHA project
+PO-2002,SUP-104,DecorCraft Imports,PRD-1012,Luxury Silk Fabric Wallpaper - Charcoal,WH-101,20,5400.00,108000.00,2026-12-19,Pending,Replenish low-stock fabric rolls
+PO-2003,SUP-103,Margalla Gypsum & Boards,PRD-1021,Gypsum Joint Tape & Drywall Screw Pack,WH-103,50,520.00,26000.00,2026-12-20,Pending,Out-of-stock ceiling accessories
+PO-1998,SUP-101,Capital Polymer Industries,PRD-1001,WPC Fluted Wall Panel - Walnut,WH-101,60,1450.00,87000.00,2026-12-10,Confirmed,Initial showroom batch
+PO-1999,SUP-102,Diamond Insulation & Foam,PRD-1004,"Jumbolon Thermal Insulation Sheet 1""",WH-102,100,1150.00,115000.00,2026-12-12,Confirmed,Winter roof insulation stock

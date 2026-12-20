@@ -1,0 +1,40 @@
+=================================================================
+ ISLAMABADINTERIOR (I^2) - Data Structures & Core Unit Test Suite
+=================================================================
+
+[PASS] TC-01: Empty SinglyLinkedList size == 0 & isEmpty()
+[PASS] TC-02: Delete on empty SinglyLinkedList returns false
+[PASS] TC-03: LinkedList insertAtHead/Tail/Index maintains size 3
+[PASS] TC-04: LinkedList search finds middle node in 2 steps
+[PASS] TC-05: LinkedList update modifies record in place
+[PASS] TC-06: LinkedList delete head updates size to 2
+[PASS] TC-07: LinkedList deep copy survives original clear()
+[PASS] TC-08: Empty HashTable search returns false
+[PASS] TC-09: HashTable inserts 15 items and auto-rehashes (capacity > 7)
+[PASS] TC-10: HashTable case-insensitive lookup finds PRD-1007
+[PASS] TC-11: HashTable duplicate key updates value without growing size
+[PASS] TC-12: HashTable remove deletes key and decrements size
+[PASS] TC-13: Empty OrderQueue dequeue/peek return false
+[PASS] TC-14: OrderQueue FIFO peek returns first enqueued order (PO-1)
+[PASS] TC-15: OrderQueue dequeue removes PO-1 first
+[PASS] TC-16: OrderQueue removeById cancels rear order PO-3 cleanly
+[PASS] TC-17: Empty BST findMin/findMax return false and height == 0
+[PASS] TC-18: BST in-order traversal produces sorted prices (including ties)
+[PASS] TC-19: BST findMin=800 and findMax=5000
+[PASS] TC-20: BST delete node with 2 children preserves BST order
+[PASS] TC-21: BST mode switch to ByQuantity re-indexes by quantity (min=5)
+[PASS] TC-22: Bubble Sort sorts ascending & records metrics
+[PASS] TC-23: Selection Sort sorts ascending & records metrics
+[PASS] TC-24: Insertion Sort sorts ascending & records metrics
+[PASS] TC-25: All 3 sorting algorithms handle empty array safely
+[PASS] TC-26: Sample dataset loads 21 products across 15 categories
+[PASS] TC-27: Duplicate Product ID rejected cleanly
+[PASS] TC-28: Negative price input rejected cleanly
+[PASS] TC-29: Confirming FIFO Purchase Order auto-updates stock (9 -> 49)
+[PASS] TC-30: Overselling prevented cleanly
+[PASS] TC-31: Valid Sale Invoice auto-deducts stock (49 -> 40)
+[PASS] TC-32: File persistence reloads exact stock & invoices
+
+=================================================================
+ SUMMARY: 32 PASSED, 0 FAILED (Total: 32)
+=================================================================

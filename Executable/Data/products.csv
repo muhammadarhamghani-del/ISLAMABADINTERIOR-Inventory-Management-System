@@ -1,0 +1,22 @@
+id,name,category,dimensions,thickness,unit,purchasePrice,sellingPrice,supplierId,supplierName,warehouseId,quantity,minStockLevel
+PRD-1001,WPC Fluted Wall Panel - Walnut,PVC / WPC / Solid Wall Panels,6 in x 9.5 ft,24 mm,Panel,1450.00,1950.00,SUP-101,Capital Polymer Industries,WH-101,85,20
+PRD-1002,PVC Marble Wall Panel - Calacatta,PVC / WPC / Solid Wall Panels,4 x 8 ft,3 mm,Sheet,2100.00,2750.00,SUP-101,Capital Polymer Industries,WH-101,42,15
+PRD-1003,Solid Wood Ribbed Wall Panel,PVC / WPC / Solid Wall Panels,1 x 8 ft,18 mm,Panel,2800.00,3600.00,SUP-101,Capital Polymer Industries,WH-101,12,15
+PRD-1004,"Jumbolon Thermal Insulation Sheet 1""",Jumbolon Sheets,4 x 8 ft,25 mm (1 in),Sheet,1150.00,1480.00,SUP-102,Diamond Insulation & Foam,WH-102,140,30
+PRD-1005,"Jumbolon Thermal Insulation Sheet 2""",Jumbolon Sheets,4 x 8 ft,50 mm (2 in),Sheet,2200.00,2750.00,SUP-102,Diamond Insulation & Foam,WH-102,65,25
+PRD-1006,Standard Gypsum Board (Moisture Resistant),Gypsum Boards,4 x 8 ft,12.5 mm,Sheet,1350.00,1750.00,SUP-103,Margalla Gypsum & Boards,WH-102,110,30
+PRD-1007,Gypsum Ceiling Tiles - Perforated Acoustic,Gypsum Ceiling Materials,2 x 2 ft,9.5 mm,Box (10 pcs),3100.00,3950.00,SUP-103,Margalla Gypsum & Boards,WH-102,48,15
+PRD-1008,PVC False Ceiling Panel - Gloss White,PVC Ceilings,10 in x 10 ft,8 mm,Panel,480.00,680.00,SUP-101,Capital Polymer Industries,WH-103,210,40
+PRD-1009,Fiber Cement Board - Exterior Grade,Cement Boards,4 x 8 ft,12 mm,Sheet,2450.00,3150.00,SUP-103,Margalla Gypsum & Boards,WH-102,9,20
+PRD-1010,High-Density Thermopore Sheet,Thermopore Sheets,4 x 8 ft,38 mm (1.5 in),Sheet,620.00,850.00,SUP-102,Diamond Insulation & Foam,WH-102,95,25
+PRD-1011,3D Textured Vinyl Wallpaper - Gold Damask,Wallpapers & Fabric Wallpapers,21 in x 33 ft,0.45 mm,Roll,2300.00,3200.00,SUP-104,DecorCraft Imports,WH-101,34,10
+PRD-1012,Luxury Silk Fabric Wallpaper - Charcoal,Wallpapers & Fabric Wallpapers,42 in x 33 ft,0.8 mm,Roll,5400.00,7200.00,SUP-104,DecorCraft Imports,WH-101,6,10
+PRD-1013,PU Faux Stone Panel - Slate Charcoal,PU Stone,2 x 4 ft,30 mm,Panel,2900.00,3850.00,SUP-104,DecorCraft Imports,WH-101,28,12
+PRD-1014,Heavy-Duty Solid PVC Door with Frame,PVC Doors,30 x 80 in,35 mm,Door Set,8500.00,11200.00,SUP-101,Capital Polymer Industries,WH-103,18,8
+PRD-1015,Premium Artificial Grass Turf 35mm,Artificial Grass,6.5 x 82 ft Roll,35 mm Pile,Sq.Ft,145.00,210.00,SUP-105,GreenTurf & Floor Masters,WH-103,620,150
+PRD-1016,AC4 Oak Laminate Wooden Flooring,Wooden & Vinyl Flooring,48 x 7.5 in,8 mm,Box (20 sqft),3900.00,4950.00,SUP-105,GreenTurf & Floor Masters,WH-102,52,15
+PRD-1017,Waterproof SPC Vinyl Plank Flooring,Wooden & Vinyl Flooring,48 x 7 in,5 mm,Box (22 sqft),4600.00,5800.00,SUP-105,GreenTurf & Floor Masters,WH-102,7,15
+PRD-1018,High-Gloss UV Marble Sheet - Nero Gold,UV Sheets,4 x 8 ft,3.2 mm,Sheet,3400.00,4500.00,SUP-104,DecorCraft Imports,WH-101,31,12
+PRD-1019,Matte Textured Formica Laminate Sheet,Formica Sheets,4 x 8 ft,1.0 mm,Sheet,1850.00,2450.00,SUP-104,DecorCraft Imports,WH-101,58,20
+PRD-1020,Galvanized Ceiling T-Grid & Main Runner Kit,Ceiling Accessories,12 ft Rail,0.4 mm GI,Kit,1650.00,2200.00,SUP-103,Margalla Gypsum & Boards,WH-103,74,20
+PRD-1021,Gypsum Joint Tape & Drywall Screw Pack,Ceiling Accessories,90 m Roll,Standard,Pack,520.00,750.00,SUP-103,Margalla Gypsum & Boards,WH-103,0,15
