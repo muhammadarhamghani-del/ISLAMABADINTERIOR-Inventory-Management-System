@@ -21,9 +21,16 @@ int main(int argc, char* argv[]) {
     QString appDir = QCoreApplication::applicationDirPath();
     std::string dataDir = (appDir + "/Data").toStdString();
     if (!std::filesystem::exists(dataDir)) {
-        std::string parentData = (appDir + "/../Data").toStdString();
-        if (std::filesystem::exists(parentData)) {
-            dataDir = parentData;
+        const QStringList candidates = {
+            appDir + "/../Data",
+            appDir + "/../../Data",
+            QDir::currentPath() + "/Data"
+        };
+        for (const QString& candidate : candidates) {
+            if (std::filesystem::exists(candidate.toStdString())) {
+                dataDir = candidate.toStdString();
+                break;
+            }
         }
     }
 
